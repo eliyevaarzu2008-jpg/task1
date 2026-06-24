@@ -1,0 +1,32 @@
+ul{
+    width: 80%;
+    margin: 25px auto;
+    display: flex;
+    justify-content: space-evenly;
+}
+li{
+    list-style: none;
+    border: 2px solid gray;
+    border-radius: 5px;
+    padding: 15px 25 px;
+    position: relative;
+    transition: 0.5s;
+}
+.right:hover{
+    right: 5 px;
+}
+.left:hover{
+    left: 5px;
+}
+.top:hover{
+    top: 5px;
+}
+.bottom:hover{
+    bottom: 5px;
+}
+.back:hover{
+    z-index: 1;
+}
+.forward.hover{
+    z-index: -1;
+}
